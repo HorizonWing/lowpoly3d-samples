@@ -15,14 +15,24 @@ All four preview meshes in `models/` are real binary `.GLB` files parsed directl
 | `models/preview-knight.glb` | Knight | 2,586 | 3,500 | 536 KB | 1 | 1 |
 | `models/preview-treasure-chest.glb` | Treasure Chest | 2,654 | 3,324 | 513 KB | 1 | 1 |
 
+## Face Limit vs. Measured Output (Hyper3D Low Poly)
+
+On `hyper3d-lowpoly` (Quad topology, Basic resolution, `.GLB` output, measured 2027-01-02), the requested face limit acts as a target rather than a hard ceiling, so always inspect the actual triangle counter after generation:
+
+| Requested Face Limit | Returned Triangles | Returned Vertices | File Size |
+| ---: | ---: | ---: | ---: |
+| 400 | 486 | 682 | 264 KB |
+| 2,000 | 1,792 | 1,774 | 298 KB |
+| 8,000 | 6,204 | 5,036 | 435 KB |
+
 ## Platform Specifications (lowpoly3d.app)
 
 - **Three Studio Modes:** Text-to-3D, Image-to-3D, and High-Poly Mesh-to-Low-Poly retopology.
 - **Nine fal.ai Engines:** Hyper3D Low Poly, Meshy T2, Meshy T2.5, Meshy T3 Preview, Tripo P1, Tripo P2 Quad, Tripo3D Remesh, Hunyuan3D v3 LowPoly, and Meshy 7.5 LowPoly.
-- **Topology Controls:** Quad or triangle selection with face-limit caps from 48 to 50,000 polygons depending on engine.
+- **Topology Controls:** Quad or triangle selection with face limits from 48 to 50,000 polygons depending on engine.
 - **Credit Costs:** 20 to 160 credits per run, with automatic refunds on failed generation jobs.
 - **Export Formats:** `.GLB`, `.OBJ`, `.STL`, `.FBX`, and `.USDZ` (format options vary by selected engine; explicit selection on Hyper3D Low Poly).
-- **Local Viewport:** Inspect local `.GLB` files up to 50 MB directly in the browser using Shaded, Shaded + Wireframe, Wireframe, and Clay modes.
+- **Local Viewport:** Inspect local `.GLB` files up to 150 MB directly in the browser using Shaded, Shaded + Wireframe, Wireframe, and Clay modes.
 
 ## Pricing (`lowpoly3d.app/pricing`)
 
@@ -50,4 +60,6 @@ All four preview meshes in `models/` are real binary `.GLB` files parsed directl
 - Pricing & Credits: [https://lowpoly3d.app/pricing](https://lowpoly3d.app/pricing)
 - About & Specs: [https://lowpoly3d.app/about](https://lowpoly3d.app/about)
 - Complete Low Poly Guide: [https://lowpoly3d.app/blog/what-is-low-poly](https://lowpoly3d.app/blog/what-is-low-poly)
+- Low Poly vs High Poly Guide: [https://lowpoly3d.app/blog/low-poly-vs-high-poly](https://lowpoly3d.app/blog/low-poly-vs-high-poly)
+- How to Make Low Poly Models with AI: [https://lowpoly3d.app/blog/how-to-make-low-poly-models](https://lowpoly3d.app/blog/how-to-make-low-poly-models)
 - Support: `support@lowpoly3d.app`
